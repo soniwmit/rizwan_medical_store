@@ -1,0 +1,58 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Rizwan Medical Store Front View",
+    "category": "Store Front",
+    "image": "/src/assets/images/store_front_view_1785571286882.jpg",
+    "caption": "Clean, prominent storefront located at Chowk, Paliganj - Sigori Rd, Sigodi."
+  },
+  {
+    "id": "gal-2",
+    "title": "Organized Medicine Shelves",
+    "category": "Medicine Shelves",
+    "image": "/src/assets/images/pharmacy_hero_bg_1785571273855.jpg",
+    "caption": "Meticulously organized temperature-controlled medicine inventory."
+  },
+  {
+    "id": "gal-3",
+    "title": "Professional Pharmacist Service",
+    "category": "Customer Service",
+    "image": "/src/assets/images/pharmacist_service_1785571301376.jpg",
+    "caption": "Experienced staff offering patient counselling and medication guidance."
+  },
+  {
+    "id": "gal-4",
+    "title": "Digital Health Equipment Display",
+    "category": "Equipment",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Certified digital BP monitors, glucometers, nebulizers, and pulse oximeters."
+  },
+  {
+    "id": "gal-5",
+    "title": "Genuine OTC & Baby Care Section",
+    "category": "Products",
+    "image": "https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Comprehensive selection of baby hygiene, nutrition, and personal wellness products."
+  },
+  {
+    "id": "gal-6",
+    "title": "Cold Chain & Vaccine Storage Unit",
+    "category": "Medicine Shelves",
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Dedicated refrigeration units maintaining 2°C to 8°C for temperature-sensitive drugs."
+  },
+  {
+    "id": "gal-7",
+    "title": "Surgical Supplies & First Aid Corner",
+    "category": "Equipment",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Sterile bandages, surgical gloves, wound dressings, and emergency first aid items."
+  },
+  {
+    "id": "gal-8",
+    "title": "Fast WhatsApp Express Dispatch Area",
+    "category": "Customer Service",
+    "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Prompt order packing and prescription verification for local home delivery."
+  }
+]

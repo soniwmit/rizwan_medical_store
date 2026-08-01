@@ -1,0 +1,6 @@
+{
+  "name": "Rizwan Medical Store",
+  "description": "Your Trusted Medical Store for Genuine Medicines & Healthcare Needs in Sigodi, Bihar",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
