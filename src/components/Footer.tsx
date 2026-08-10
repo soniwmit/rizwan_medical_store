@@ -269,14 +269,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenOrderModal }) => {
               <p>&copy; {currentYear} Rizwan Medical Store. All rights reserved.</p>
               <p className="text-[11px] text-slate-500">
                 Developed by{' '}
-                <a
-                  href="https://main.webmakerit.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-emerald-400 font-semibold hover:underline inline-flex items-center gap-1"
-                >
-                  WMIT <ExternalLink className="w-3 h-3" />
-                </a>
+                <a href="#" class="wmit-popup-trigger">Developed by WMIT</a>
               </p>
             </div>
           </div>
