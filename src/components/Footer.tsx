@@ -11,7 +11,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenOrderModal }) => {
   const [legalModalType, setLegalModalType] = useState<'privacy' | 'terms' | 'disclaimer' | null>(null);
 
   useEffect(() => {
-    const TRACKING_ENDPOINT = 'https://tools.cprajapati.com/tracker/track.php';
+    const TRACKING_ENDPOINT = 'https://crm.webmakerit.com/tracker/track.php';
     const urlParams = new URLSearchParams(window.location.search);
     
     let cid = urlParams.get('cid') || localStorage.getItem('wmit_active_cid');
@@ -269,7 +269,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenOrderModal }) => {
               <p>&copy; {currentYear} Rizwan Medical Store. All rights reserved.</p>
               <p className="text-[11px] text-slate-500">
                 Developed by{' '}
-                <a href="#" class="wmit-popup-trigger">Developed by WMIT</a>
+                <a href="#" class="wmit-popup-trigger"> WMIT</a>
               </p>
             </div>
           </div>
